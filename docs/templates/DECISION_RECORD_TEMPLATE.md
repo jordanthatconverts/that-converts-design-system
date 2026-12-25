@@ -1,0 +1,11 @@
+### DEC-XXX — [Short decision title]
+- **Status:** Proposed / Confirmed / Needs decision / Deferred / Validated in build / Superseded
+- **Date:** YYYY-MM-DD
+- **Decision:** [Exact decision or proposal]
+- **Approval:** [User-approved / Codex recommendation / pending]
+- **Rationale:** [Why]
+- **Alternatives considered:** [Options]
+- **Implications:** [Architecture, scope, dependencies]
+- **Validation:** Not validated / validation details
+- **Related decisions:** [IDs]
+- **Supersedes / superseded by:** [IDs]
